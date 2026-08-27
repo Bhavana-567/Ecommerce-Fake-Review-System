@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pymongo
+motor
+python-dotenv
+pydantic
+pydantic-settings
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+email-validator
+bcrypt
+scikit-learn
+pandas
+numpy
+nltk
+joblib
