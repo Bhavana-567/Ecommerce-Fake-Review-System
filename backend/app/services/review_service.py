@@ -4,6 +4,7 @@ from ml.predict import predict_review
 
 def add_review(review, user):
 
+    # AI analyzes the review in the backend
     prediction = predict_review(review.review)
 
     review_data = {
@@ -11,16 +12,18 @@ def add_review(review, user):
         "review": review.review,
         "rating": review.rating,
         "user_email": user["email"],
+
+        # Prediction is stored for admin
         "prediction": prediction
     }
 
     result = reviews_collection.insert_one(review_data)
 
+    # Do NOT send prediction to the user
     return {
         "success": True,
         "review_id": str(result.inserted_id),
-        "prediction": prediction,
-        "message": "Review analyzed successfully"
+        "message": "Review submitted successfully"
     }
 
 

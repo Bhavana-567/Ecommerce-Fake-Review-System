@@ -161,18 +161,13 @@ function Products() {
     <div className="container mt-5">
 
       {/* Heading */}
-      <div className="d-flex justify-content-between align-items-center mb-4">
-        <div>
-          <h2>🛍️ Products</h2>
-          <p className="text-muted">
-            Explore products and check customer reviews
-          </p>
-        </div>
+     <div className="mb-4">
+  <h2>🛍️ Products</h2>
 
-        <span className="badge bg-primary fs-6">
-          {filteredProducts.length} Products
-        </span>
-      </div>
+  <p className="text-muted">
+    Explore products and check customer reviews
+  </p>
+</div>
 
 
       {/* Search + Filter */}
